@@ -3823,6 +3823,7 @@ A curated collection of resources covering ATM security research, penetration te
   * **[Recon-ng](https://github.com/lanmaster53/recon-ng)** - Full-featured reconnaissance framework
   * **[theHarvester](https://github.com/laramies/theHarvester)** - E-mail, subdomain, and name harvesting
   * **[OSINT-SPY](https://github.com/SharoSec/OSINT-SPY)** - All-in-one OSINT toolkit
+  * **[UserSearch](https://usersearch.com/)** - Username, email and phone searches with premium OSINT data from multiple providers, cases and reports. Some username checks need no account; full access requires an account and premium data is paid.
 
 **Username & Social Media OSINT**
 
