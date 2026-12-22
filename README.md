@@ -581,8 +581,13 @@ Now You can visit the website and explore all the resources: https://offensive-r
 
 
 - Courses
-  - <a href="https://institute.sektor7.net/red-team-operator-malware-development-essentials">RED TEAM Operator: Malware Development Essentials Course</a>
-  - <a href="https://institute.sektor7.net/rto-maldev-intermediate">RED TEAM Operator: Malware Development Intermediate Course</a>
+  - <a href="https://www.sektor7.institute/course/rto-md1">RED TEAM Operator: Malware Development Essentials Course</a>
+  - <a href="https://www.sektor7.institute/course/rto-md2">RED TEAM Operator: Malware Development Intermediate Course</a>
+  - <a href="https://www.sektor7.institute/course/rto-md3">RED TEAM Operator: Malware Development Advanced - Vol.1 Course</a>
+  - <a href="https://www.sektor7.institute/course/rto-md4">RED TEAM Operator: Malware Development Advanced - Vol.2 Course</a>
+  - <a href="https://www.sektor7.institute/course/rto-wev">RED TEAM Operator: Windows Evasion Course</a>
+  - <a href="https://www.sektor7.institute/course/rto-pers">RED TEAM Operator: Windows Persistence Course</a>
+  - <a href="https://www.sektor7.institute/course/rto-lpe">RED TEAM Operator: Privilege Escalation in Windows Course</a>
   - <a href="https://www.udemy.com/course/build-undetectable-malware-using-c-language-ethical-hacking/">Build Undetectable Malware Using C Language: Ethical Hacking</a>
   - <a href="https://www.udemy.com/course/malware-development-beginner-level/">Practical Malware Development For Beginners</a>
   - <a href="https://www.udemy.com/course/coding-botnet-backdoor-in-python-for-ethical-hacking/">Coding Botnet & Backdoor In Python For Ethical Hacking</a>
